@@ -1,0 +1,280 @@
+body {
+    background: rgba(0, 0, 0, 0.4) url('./imagem/ImagemdeFundo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    padding-top: 80px;
+}
+
+p {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+h1 {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+h2 a {
+    color: rgb(2, 162, 255);
+}
+
+header ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header li {
+    margin-right: 20px;
+    
+}
+
+header a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #333;
+    border-radius: 5px;
+}
+
+header a:hover {
+    background-color: #555;
+}
+
+header li:last-child a {
+    background-color: rgb(2, 162, 255);
+}
+
+header li:last-child a:hover {
+    background-color: rgb(2, 162, 255);
+}
+
+header img {
+    width: 40px;
+    height: auto;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 100%;
+    margin-top: 15px;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    margin-top: 14px;
+    padding: 5px;
+    padding-left: 15px;
+    width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0f0e0d;
+    box-shadow: 0px 3px 5px rgb(122, 122, 122);
+}
+
+.about {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+.about p {
+    font-size: 20px;
+    color: white;
+    background-color: #333;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+
+
+.login {
+    min-height: calc(100vh - 80px);
+    padding: 110px 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45) url('./imagem/ImagemdeFundo.jpg') center/cover no-repeat;
+}
+
+.login .container {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    justify-content: center;
+}
+
+.login .card {
+    width: 110%;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 34px;
+    padding: 36px 30px;
+    box-shadow: 0 24px 90px rgba(0, 0, 0, 0.25);
+    color: #111;
+}
+
+.login .card h2 {
+    margin: 0 0 22px;
+    font-size: 28px;
+    color: blue;
+    text-align: center;
+}
+
+.login .formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.login .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login .campo span {
+    color: #222;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.login .campo input,
+.login .campo select {
+    width: 100%;
+    padding: 14px 2px;
+    border: 1px solid #c4c4c4;
+    border-radius: 14px;
+    background: #fff;
+    font-size: 15px;
+    color: #111;
+}
+
+.login .campo input:focus,
+.login .campo select:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0 0 0 4px rgba(237, 20, 91, 0.12);
+}
+
+.login .botao {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    border-radius: 14px;
+    background: #1602f3;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.login .botao:hover {
+    transform: translateY(-1px);
+    background: #7a69f8;
+}
+
+.login p {
+    font-size: 13px;
+    color: #444;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.login p a {
+    color: #4702db;
+    font-weight: 700;
+}
+
+.card_erro {
+    display: none;
+    background: #fff4f4;
+    color: #3c07d0;
+    border-radius: 16px;
+    border: 1px solid #f2c2c2;
+    padding: 14px 16px;
+    max-width: 100%;
+    margin-bottom: 18px;
+}
+
+.card_erro #mensagem_erro {
+    font-size: 14px;
+}
+
+@media (max-width: 720px) {
+    .login {
+        padding: 100px 16px 30px;
+    }
+
+    .login .card {
+        padding: 28px 22px;
+    }
+
+    .header {
+        width: 92%;
+    }
+
+    header ul {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+}
